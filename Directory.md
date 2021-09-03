@@ -4,7 +4,7 @@ Access the in-game directory by typing "directory" into the first line of the cu
 
 The following sub-directories are supported.  I figured if you are here you might just want to use this wiki as the directory instead of the in-game display.  Text is not the same as in-game.  Some items are explained further here.  Text space is limited in-game.
 
-[Script Link](https://github.com/Potateau/Space-Engineers/blob/main/CargoDisplay/script.cs)
+[Script Link](https://github.com/Potateau/Space-Engineers/blob/main/Directory/script.cs)
 
 ## "sortingdirectory"
 
