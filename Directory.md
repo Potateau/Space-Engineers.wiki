@@ -11,6 +11,8 @@ The following sub-directories are supported.  I figured if you are here you migh
 For any container to interact with the script the custom data field must be set properly following the text below.  It is not case sensitive.
 Containers may be configured to store multiple types of items by writing all the related text items into the custom data field.
 
+[Associated Script](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)
+
 Note:
 - Containers are only sorted within a grid.
 - Items move as a stack and will only move if space is available for the entire stack.  This is measured in L.
@@ -29,6 +31,8 @@ Miscellaneous => misc
 ## "cargodirectory"
 
 To display the inventories of items the first line in the Custom Data field must be "cargodisplay"
+
+[Associated Script](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Display)
 
 Note:
 - Refer to .sbc files in SpaceEngineers\Content\Data for the filename of items.
