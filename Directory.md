@@ -4,7 +4,7 @@ Access the in-game directory by typing "directory" into the first line of the cu
 
 The following sub-directories are supported.  
 - The Main Page link brings you to the page for the script that the directory supports.
-- The Associated Script link brings you directly to the functioning script that does what the directory supports.
+- The Script Link brings you directly to the functioning script that does what the directory supports.
 
 [Script Link](https://github.com/Potateau/Space-Engineers/blob/main/Directory/script.cs)
 
