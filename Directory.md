@@ -1,8 +1,8 @@
-# The directory script does nothing but display information on how to use the other scripts.
+The directory script does nothing but display information on how to use the other scripts.
 
-# Access the in-game directory by typing "directory" into the first line of the custom data of an LCD panel (known as a text panel in-game).
+Access the in-game directory by typing "directory" into the first line of the custom data of an LCD panel (known as a text panel in-game).
 
-# The following sub-directories are supported.  I figured if you are here you might just want to use this wiki as the directory instead of the in-game display.  Text is not the same as in-game.  Some items are explained further here.  Text space is limited in-game.
+The following sub-directories are supported.  I figured if you are here you might just want to use this wiki as the directory instead of the in-game display.  Text is not the same as in-game.  Some items are explained further here.  Text space is limited in-game.
 
 ## "sortingdirectory"
 
