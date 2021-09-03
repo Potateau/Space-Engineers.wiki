@@ -2,13 +2,15 @@ The directory script does nothing but display information on how to use the othe
 
 Access the in-game directory by typing "directory" into the first line of the custom data of an LCD panel.
 
+[Script Link](https://github.com/Potateau/Space-Engineers/blob/main/Directory/script.cs)
+
 ***
 
 The following sub-directories are supported.  
 - The Main Page link brings you to the page for the script that the directory supports.
 - The Script Link brings you directly to the functioning script that does what the directory supports.
 
-[Script Link](https://github.com/Potateau/Space-Engineers/blob/main/Directory/script.cs)
+
 
 ## "sortingdirectory"
 
