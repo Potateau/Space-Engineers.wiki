@@ -1,10 +1,10 @@
-The directory script does nothing but display information on how to use the other scripts.
+# The directory script does nothing but display information on how to use the other scripts.
 
-Access the in-game directory by typing "directory" into the first line of the custom data of an LCD panel (known as a text panel in-game).
+# Access the in-game directory by typing "directory" into the first line of the custom data of an LCD panel (known as a text panel in-game).
 
-The following sub-directories are supported.  I figured if you are here you might just want to use this wiki as the directory instead of the in-game display.  Text is not the same as in-game.  Some items are explained further here.  Text space is limited in-game.
+# The following sub-directories are supported.  I figured if you are here you might just want to use this wiki as the directory instead of the in-game display.  Text is not the same as in-game.  Some items are explained further here.  Text space is limited in-game.
 
-"sortingdirectory"
+## "sortingdirectory"
 
 For any container to interact with the script the custom data field must be set properly following the text below.  It is not case sensitive.
 Containers may be configured to store multiple types of items by writing all the related text items into the custom data field.
@@ -22,7 +22,7 @@ Ammo Storage => "ammo"
 Tool Storage => "tool"
 Miscellaneous => "misc" 
 
-"cargodirectory"
+## "cargodirectory"
 
 To display the inventories of items the first line in the Custom Data field must be "cargodisplay"
 
