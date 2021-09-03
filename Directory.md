@@ -18,7 +18,7 @@ To sort grid cargo.
 [Main Page](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)  
 [Script Link](https://github.com/Potateau/Space-Engineers/blob/main/CargoSorter/script.cs)
 
-## "cargodirectory"
+## "cargodisplaydirectory"
 
 To display the inventories of items the first line in the Custom Data field must be "cargodisplay"
 
