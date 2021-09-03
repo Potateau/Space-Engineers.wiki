@@ -10,7 +10,11 @@ The following sub-directories are supported.
 - The Main Page link brings you to the page for the script that the directory supports.
 - The Script Link brings you directly to the functioning script that does what the directory supports.
 
+## "cargodisplaydirectory"
+To display grid cargo.
 
+[Main Page](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Display)  
+[Script Link](https://github.com/Potateau/Space-Engineers/blob/main/CargoDisplay/script.cs)
 
 ## "cargosortingdirectory"
 To sort grid cargo.  
@@ -18,8 +22,3 @@ To sort grid cargo.
 [Main Page](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)  
 [Script Link](https://github.com/Potateau/Space-Engineers/blob/main/CargoSorter/script.cs)
 
-## "cargodisplaydirectory"
-To display grid cargo.
-
-[Main Page](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Display)  
-[Script Link](https://github.com/Potateau/Space-Engineers/blob/main/CargoDisplay/script.cs)
