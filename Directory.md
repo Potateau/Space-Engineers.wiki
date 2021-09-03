@@ -39,7 +39,7 @@ Note:
 
 Enter the items you want to see the inventory of on each line as "filename/displayname".  Use "line break" to get a line break in the display. Formatting must follow the example below.
 
-Example Custom Data Text:
+Example Custom Data Text:  
 cargodisplay  
 Steel Plate/Steel Plates  
 Large Tube/Large Steel Tubes  
