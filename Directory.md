@@ -15,12 +15,12 @@ Note:
 - Hydrogen and Oxygen Bottles are not sorted and will simply remain in whichever container they are placed.
 - Script uses a loose text search so if you write Oregon in the custom data field it will sort ore into that container.
 
-Ore Storage => "ore" 
-Ingot Storage => "ingot" 
-Component Storage => "component" 
-Ammo Storage => "ammo" 
-Tool Storage => "tool" 
-Miscellaneous => "misc"  
+Ore Storage => ore
+Ingot Storage => ingot
+Component Storage => component
+Ammo Storage => ammo 
+Tool Storage => tool
+Miscellaneous => misc 
 
 ## "cargodirectory"
 
