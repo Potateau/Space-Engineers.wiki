@@ -11,7 +11,7 @@ The following sub-directories are supported.  I figured if you are here you migh
 For any container to interact with the script the custom data field must be set properly following the text below.  It is not case sensitive.
 Containers may be configured to store multiple types of items by writing all the related text items into the custom data field.
 
-[Main Page](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)
+[Main Page](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)  
 [Associated Script](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)
 
 Note:
