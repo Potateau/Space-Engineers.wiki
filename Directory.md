@@ -8,26 +8,8 @@ The following sub-directories are supported.  I figured if you are here you migh
 
 ## "sortingdirectory"
 
-For any container to interact with the script the custom data field must be set properly following the text below.  It is not case sensitive.
-Containers may be configured to store multiple types of items by writing all the related text items into the custom data field.
-
 [Main Page](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)  
 [Associated Script](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)
-
-Note:
-- Containers are only sorted within a grid.
-- Items move as a stack and will only move if space is available for the entire stack.  This is measured in L.
-- Hydrogen and Oxygen Bottles are not sorted and will simply remain in whichever container they are placed.
-- Script uses a loose text search so if you write Oregon in the custom data field it will sort ore into that container.
-
-
-Ore Storage => ore  
-Ingot Storage => ingot  
-Component Storage => component  
-Ammo Storage => ammo  
-Tool Storage => tool  
-Miscellaneous => misc
-
 
 ## "cargodirectory"
 
