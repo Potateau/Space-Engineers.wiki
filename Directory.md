@@ -16,12 +16,18 @@ Note:
 - Script uses a loose text search so if you write Oregon in the custom data field it will sort ore into that container.
 
 
-* Ore Storage => ore
+Ore Storage => ore
+
 Ingot Storage => ingot
+
 Component Storage => component
-Ammo Storage => ammo 
+
+Ammo Storage => ammo
+
 Tool Storage => tool
-Miscellaneous => misc 
+
+Miscellaneous => misc
+
 
 ## "cargodirectory"
 
