@@ -12,7 +12,7 @@ The following sub-directories are supported.
 
 
 
-## "sortingdirectory"
+## "cargosortingdirectory"
 To sort grid cargo.  
 
 [Main Page](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)  
