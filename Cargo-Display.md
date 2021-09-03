@@ -6,6 +6,8 @@ Script for displaying grid cargo onto text panels.
 ***
 The cargo display script functions within the grid that the programmable block is part of.  This functionality was chosen so inventories did not change if a ship docked to the grid running the script.  It also allows smaller ships to run this script while docked.
 
+Currently working to include searching assembler and refinery inventories.
+
 ## Custom Data Configuration
 To display the inventories of items the first line in the Custom Data field must be "cargodisplay"
 
