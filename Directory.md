@@ -11,7 +11,7 @@ The following sub-directories are supported.
 ## "sortingdirectory"
 
 [Main Page](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)  
-[Associated Script](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)
+[Script Link](https://github.com/Potateau/Space-Engineers/blob/main/CargoSorter/script.cs)
 
 ## "cargodirectory"
 
