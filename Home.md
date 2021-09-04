@@ -4,5 +4,7 @@ Currently the scripts are for simple cargo display and sorting.  Nothing special
 
 ### [Directory](https://github.com/Potateau/Space-Engineers/wiki/Directory)  
 ### [Cargo Display](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Display)  
-### [Cargo Sorter](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)  
 ### [Cargo Display and Assembly](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Display-and-Assembly)  
+### [Cargo Sorter](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)  
+
+
