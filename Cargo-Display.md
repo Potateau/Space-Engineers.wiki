@@ -31,7 +31,7 @@ hydrogen tank count/
 
 Additional information may also be displayed to communicate production goals.  Adding "=number" to the end of a line will display "/number" after the inventory count.
 
-Example Custom Data Text:
+Example Custom Data Text:  
 cargodisplay  
 Steel Plate/Steel Plates=100000  
 Large Tube/Large Steel Tubes=1000  
