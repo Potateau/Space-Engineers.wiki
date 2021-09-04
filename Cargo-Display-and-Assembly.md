@@ -6,7 +6,7 @@ To display grid cargo and maintain stock.  Builds on the Cargo Display script to
 ***
 The cargo display and assembly script functions within the grid that the programmable block is part of.  This functionality was chosen so inventories did not change if a ship docked to the grid running the script.  It also allows smaller ships to run this script while docked.  Further, many items could be falsely queued into assemblers if it effected connected grids.
 
-**Potential User Issues**
+## Potential User Issues
 This script is highly recommends the grid having only one assembler that is not set to cooperative mode.  If you have multiple assemblers not set to cooperative mode it will queue missing items in all of them.  The queue has been set to 10 at a time so you will not overshoot the production goal by a large amount if this is the case, however, many assemblers not set to cooperative mode and even combined with even one assembler set to cooperative mode can make you over produce by a large amount if you are short on resources.
 
 ## Custom Data Configuration
