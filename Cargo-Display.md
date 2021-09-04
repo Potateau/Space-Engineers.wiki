@@ -12,13 +12,13 @@ Does not include assembler and refinery inventories.
 To display the inventories of items the first line in the Custom Data field must be "cargodisplay"
 
 Note:
-- Refer to .sbc files in SpaceEngineers\Content\Data for the filename of items.
+- Refer to .sbc files in SpaceEngineers\Content\Data for the subtypeId of items.
 - Ores and Ingots cause an issue since they share the same name. Include Ore or Ingot as a suffix in the filename to distinguish.
 - Stone and Ice are ores.
 - Hydrogen and Oxygen displays are custom.  See in the example below for hydrogen; oxygen uses the same format.  No display name functionality.
 - The "/" is necessary where shown.
 
-Enter the items you want to see the inventory of on each line as "filename/displayname".  Use "line break" to get a line break in the display. Formatting must follow the example below.
+Enter the items you want to see the inventory of on each line as "subtypeId/displayname".  Use "line break" to get a line break in the display. Formatting must follow the example below.
 
 Example Custom Data Text:  
 cargodisplay  
