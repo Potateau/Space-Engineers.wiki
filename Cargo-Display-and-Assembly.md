@@ -47,3 +47,5 @@ hydrogen capacity/
 hydrogen tank count/  
 
 ## Supported Items
+- Steel Plates
+- Large Steel Tubes
