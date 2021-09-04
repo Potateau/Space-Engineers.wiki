@@ -40,7 +40,7 @@ hydrogen storage/
 hydrogen capacity/  
 hydrogen tank count/  
 
-## Supported Items
+## Quick Reference
 |Display Name|SubtypId|
 |:---:|:---:|
 |Steel Plates|SteelPlates|
