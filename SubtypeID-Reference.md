@@ -1,7 +1,7 @@
 [Space Engineers Wiki](https://www.spaceengineerswiki.com/index.php?title=Property:SubtypeId&until=Vanilla%2FComponent%2FThrust#SMWResults)
 
-|Display Name|SubtypeId|
-|:---:|:---:|
+|Display Name|Component SubtypeId|Blueprint SubtypeId
+|:---:|:---:|:---:|
 |MR-20 Magazine|AutomaticRifleGun_Mag_20rd|
 |200mm Missile Container|Missile200mm|
 |25x184mm NATO Ammo Container|NATO_25x184mm|
