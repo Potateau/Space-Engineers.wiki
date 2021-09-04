@@ -41,7 +41,7 @@ hydrogen capacity/
 hydrogen tank count/  
 
 ## Quick Reference
-|Display Name|SubtypId|
+|Display Name|SubtypeId|
 |:---:|:---:|
 |Steel Plates|SteelPlates|
 |Large Steel Tubes|LargeTube|
