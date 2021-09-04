@@ -7,7 +7,9 @@ Script to sort grid cargo.
 ***
 The cargo sorter script functions within the grid that the programmable block is part of.  Item transfer between grids must be done using vanilla methods such as sorter conveyor blocks.  This functionality was chosen to ensure that a construction ship was not drained of all its components if it docked to a grid that was running the script.  It would also drain all the ice out of a ship's cargo which would not be fun for maintaining O2 and H2 levels.
 
-Currently working to pull items out of assembler and refinery output inventories.
+Assembler and Refinery output inventories are automatically emptied into cargo containers if there are appropriate cargo containers available.
+
+Currently working on balancing input inventories of refineries.  For now sharing mode is adequate for assemblers and they will only pull the resources they need into their input inventories.
 
 ## Custom Data Configuration
 For any container to interact with the script the custom data field must be set properly following the text below. It is not case sensitive. Containers may be configured to store multiple types of items by writing all the related text items into the custom data field.
