@@ -13,7 +13,7 @@ The following sub-directories are supported.  See their main pages for more info
 ## "cargodisplaydirectory"
 To display grid cargo.
 
-[Main Page](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Display)  
+[Main Page - Cargo Display](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Display)  
 [Script Link](https://github.com/Potateau/Space-Engineers/blob/main/CargoDisplay/script.cs)
 
 ## "cargodisplayandassembledirectory"
@@ -21,12 +21,12 @@ To display grid cargo and maintain stock.
 
 Not yet coded in directory script.
 
-[Main Page](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Display-and-Assembly)  
+[Main Page - Cargo Display and Assembly](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Display-and-Assembly)  
 [Script Link](https://github.com/Potateau/Space-Engineers/blob/main/CargoDisplayAndAssembly/script.cs)
 
 ## "cargosortingdirectory"
 To sort grid cargo.  
 
-[Main Page](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)  
+[Main Page - Cargo Sorter](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)  
 [Script Link](https://github.com/Potateau/Space-Engineers/blob/main/CargoSorter/script.cs)
 
