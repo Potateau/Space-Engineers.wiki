@@ -16,6 +16,12 @@ To display grid cargo.
 [Main Page](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Display)  
 [Script Link](https://github.com/Potateau/Space-Engineers/blob/main/CargoDisplay/script.cs)
 
+## "cargodisplayandassembledirectory"
+To display grid cargo and maintain stock.
+
+[Main Page](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Display-and-Assembly)
+[Script Link](https://github.com/Potateau/Space-Engineers/blob/main/CargoDisplayAndAssembly/script.cs)
+
 ## "cargosortingdirectory"
 To sort grid cargo.  
 
