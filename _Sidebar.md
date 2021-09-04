@@ -1,5 +1,6 @@
 # [Home](https://github.com/Potateau/Space-Engineers/wiki)
 ### [Directory](https://github.com/Potateau/Space-Engineers/wiki/Directory)  
 ### [Cargo Display](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Display)  
-### [Cargo Sorter](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)  
 ### [Cargo Display and Assembly](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Display-and-Assembly)  
+### [Cargo Sorter](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)  
+
