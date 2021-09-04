@@ -52,3 +52,4 @@ hydrogen tank count/
 |Steel Plates|SteelPlates|Yes|
 |Large Steel Tubes|LargeTube|Yes|  
 - working on rest of vanilla
+- all items are supported for display if you know the correct subtypeId
