@@ -47,7 +47,7 @@ hydrogen capacity/
 hydrogen tank count/  
 
 ## Supported Items
-|Display Name|SubtypId|Supported|
+|Display Name|SubtypId|Assembly Supported|
 |:---:|:---:|:---:|
 |Steel Plates|SteelPlates|Yes|
 |Large Steel Tubes|LargeTube|Yes|  
