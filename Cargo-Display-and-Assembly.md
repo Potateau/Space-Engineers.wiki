@@ -4,4 +4,43 @@ To display grid cargo and maintain stock.  Builds on the Cargo Display script to
 [Directory](https://github.com/Potateau/Space-Engineers/wiki/Directory#cargodisplayandassembledirectory)
 
 ***
+The cargo display and assembly script functions within the grid that the programmable block is part of.  This functionality was chosen so inventories did not change if a ship docked to the grid running the script.  It also allows smaller ships to run this script while docked.  Further, many items could be falsely queued into assemblers if it effected connected grids.
+
+**Potential User Issues**
+This script is highly recommends the grid having only one assembler that is not set to cooperative mode.  If you have multiple assemblers not set to cooperative mode it will queue missing items in all of them.  The queue has been set to 10 at a time so you will not overshoot the production goal by a large amount if this is the case, however, many assemblers not set to cooperative mode and even combined with even one assembler set to cooperative mode can make you over produce by a large amount if you are short on resources.
+
+## Custom Data Configuration
+To display the inventories of items and control stock of those items the first line in the Custom Data field must be "cargodisplayandassembly"
+
+Note:
+- Refer to .sbc files in SpaceEngineers\Content\Data for the subtypeId of items.
+- Ores and Ingots cause an issue since they share the same name. Include Ore or Ingot as a suffix in the filename to distinguish.
+- Stone and Ice are ores.
+- Hydrogen and Oxygen displays are custom. See in the example below for hydrogen; oxygen uses the same format. No display name functionality.
+- The "/" is necessary where shown.
+- The "=" is necessary for the automatic stock portion of the script to function, otherwise the script functions as an inventory display.
+
+
+
+Enter the items you want to see the inventory of on each line as "subtypeId/displayname".  Use "line break" to get a line break in the display.  Formatting must follow the example below.
+
+Example Custom Data Text:  
+cargodisplayandassembly  
+Steel Plate/Steel Plates  
+Large Tube/Large Steel Tubes  
+line break  
+hydrogen storage/  
+hydrogen capacity/  
+hydrogen tank count/  
+
+To use the auto assembly functionality the line must be entered as "subtypeId/displayname=number" where the number is the target minimum items to keep in stock.  Display functionality of items is the same as above and a panel can be used to both only display the stock of one item and request a restock of others.
+
+Example Custom Data Text:  
+cargodisplayandassembly  
+Steel Plate/Steel Plates=100000  
+Large Tube/Large Steel Tubes=1000  
+line break  
+hydrogen storage/  
+hydrogen capacity/  
+hydrogen tank count/  
 
