@@ -40,11 +40,3 @@ line break
 hydrogen storage/  
 hydrogen capacity/  
 hydrogen tank count/  
-
-## Quick Reference
-|Display Name|SubtypeId|
-|:---:|:---:|
-|Steel Plates|SteelPlates|
-|Large Steel Tubes|LargeTube|
-- this list is for reference if you do not know how to access the .sbc files
-- all items are supported for display if you know the correct subtypeId
