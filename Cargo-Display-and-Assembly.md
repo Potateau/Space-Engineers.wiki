@@ -47,6 +47,8 @@ hydrogen capacity/
 hydrogen tank count/  
 
 ## Supported Items
-- Steel Plates
-- Large Steel Tubes
+|Display Name|SubtypId|Supported|
+|:---:|:---:|:---:|
+|Steel Plates|SteelPlates|Yes|
+|Large Steel Tubes|LargeTube|Yes|  
 - working of rest of vanilla
