@@ -6,7 +6,7 @@ Access the in-game directory by typing "directory" into the first line of the cu
 
 ***
 
-The following sub-directories are supported.  
+The following sub-directories are supported.  See their main pages for more information about using the scripts.  This page helps guide you on how to get some of the more critical information from the main pages onto LCD panels in-game.
 - The Main Page link brings you to the page for the script that the directory supports.
 - The Script Link brings you directly to the functioning script that does what the directory supports.
 
