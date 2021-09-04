@@ -1,0 +1,1 @@
+https://www.spaceengineerswiki.com/index.php?title=Property:SubtypeId&until=Vanilla%2FComponent%2FThrust#SMWResults
