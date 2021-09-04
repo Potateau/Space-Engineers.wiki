@@ -17,7 +17,9 @@ To display grid cargo.
 [Script Link](https://github.com/Potateau/Space-Engineers/blob/main/CargoDisplay/script.cs)
 
 ## "cargodisplayandassembledirectory"
-To display grid cargo and maintain stock.
+To display grid cargo and maintain stock.  
+
+Not yet coded in-game
 
 [Main Page](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Display-and-Assembly)  
 [Script Link](https://github.com/Potateau/Space-Engineers/blob/main/CargoDisplayAndAssembly/script.cs)
