@@ -9,8 +9,6 @@ The cargo sorter script functions within the grid that the programmable block is
 
 Assembler and Refinery output inventories are automatically emptied into cargo containers if there are appropriate cargo containers available.
 
-Currently working on balancing input inventories of refineries.  For now sharing mode is adequate for assemblers and they will only pull the resources they need into their input inventories.
-
 ## Custom Data Configuration
 For any container to interact with the script the custom data field must be set properly following the text below. It is not case sensitive. Containers may be configured to store multiple types of items by writing all the related text items into the custom data field.
 
@@ -32,3 +30,5 @@ Miscellaneous => misc
 Oxygen bottles have been identified to use TypeId of OxygenContainerObject.  Current script only checks for types of ore, ingot, components, ammo, and tools types.  
 Hydrogen Bottles have been identified to use TypeId of GasContainerObject. ^*  
 If script can properly identify the bottles in the inventories it will be updated to try to send them to an available O2/H2 generator or misc container.
+
+Currently working on balancing input inventories of refineries.  For now sharing mode is adequate for assemblers and they will only pull the resources they need into their input inventories.
