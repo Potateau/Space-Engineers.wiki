@@ -30,5 +30,5 @@ Miscellaneous => misc
 
 ## Development
 Oxygen bottles have been identified to use TypeId of OxygenContainerObject.  Current script only checks for types of ore, ingot, components, ammo, and tools types.
-Hydrogen Bottles have been identified to use TypeId of GasContainerObject. ^*
+Hydrogen Bottles have been identified to use TypeId of GasContainerObject. ^*  
 If script can properly identify the bottles in the inventories it will be updated to try to send them to an available O2/H2 generator or misc container.
