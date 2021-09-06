@@ -2,30 +2,30 @@
 
 |Display Name|Component SubtypeId|Blueprint SubtypeId
 |:---:|:---:|:---:|
-|MR-20 Magazine|AutomaticRifleGun_Mag_20rd|
-|200mm Missile Container|Missile200mm|
-|25x184mm NATO Ammo Container|NATO_25x184mm|
-|5.56x45mm NATO Magazine|NATO_5p56x45mm|
-|Bulletproof Glass|BulletproofGlass|
-|Canvas|Canvas|
-|Computer|Computer|
-|Construction Component|Construction|
-|Detector Components|Detector|
-|Display|Display|
-|Explosives|Explosives|
-|Girder|Girder|
-|Gravity Generator Components|GravityGenerator|
-|Interior Plate|InteriorPlate|
-|Large Steel Tubes|LargeTube|
-|Medical Components|Medical|
-|Metal Grid|MetalGrid|
-|Motor|Motor|
-|Power Cell|PowerCell|
-|Radio-Communication Components|RadioCommunication|
-|Reactor Components|Reactor|
-|Small Steel Tube|SmallTube|
-|Solar Cell|SolarCell|
-|Steel Plates|SteelPlates|
-|Superconductor Component|Superconductor|
-|Thruster Components|Thrust|
-|Zone Chip|ZoneChip|
+|MR-20 Magazine|AutomaticRifleGun_Mag_20rd|AutomaticRifleGun_Mag_20rd|
+|200mm Missile Container|Missile200mm|Missile200mm|
+|25x184mm NATO Ammo Container|NATO_25x184mm|NATO_25x184mmMagazine|
+|5.56x45mm NATO Magazine|NATO_5p56x45mm|NATO_5p56x45mmMagazine|
+|Bulletproof Glass|BulletproofGlass|BulletproofGlass|
+|Canvas|Canvas|Canvas|
+|Computer|Computer|ComputerComponent|
+|Construction Component|Construction|ConstructionComponent|
+|Detector Components|Detector|DetectorComponent
+|Display|Display|Display|
+|Explosives|Explosives|ExplosivesComponent|
+|Girder|Girder|GirderComponent|
+|Gravity Generator Components|GravityGenerator|GravityGeneratorComponent|
+|Interior Plate|InteriorPlate|InteriorPlate|
+|Large Steel Tubes|LargeTube|LargeTube|
+|Medical Components|Medical|MedicalComponent|
+|Metal Grid|MetalGrid|MetalGrid
+|Motor|Motor|MotorComponent|
+|Power Cell|PowerCell|PowerCell|
+|Radio-Communication Components|RadioCommunication|RadioCommunicationComponent|
+|Reactor Components|Reactor|ReactorComponent|
+|Small Steel Tube|SmallTube|SmallTube|
+|Solar Cell|SolarCell|SolarCell|
+|Steel Plates|SteelPlate|SteelPlate|
+|Superconductor Component|Superconductor|Superconductor|
+|Thruster Components|Thrust|ThrustComponent|
+|Zone Chip|ZoneChip|ZoneChip|
