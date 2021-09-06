@@ -11,6 +11,9 @@ Assembler and Refinery output inventories are automatically emptied into cargo c
 
 Many basic sorting functions are done by the base game.  This includes getting ore to refineries, the needed ingots to assemblers, and bottles that need filling to O2/H2 generators.
 
+## Potential User Issues
+The sorting time is restricted to once every 100 ticks but this can still make manually moving bottles from one container to another frustrating as if you try to move the item by click and drag it will just not work unless you do it between inventory checks.  Other items do not have this issue.
+
 ## Custom Data Configuration
 For any container to interact with the script the custom data field must be set properly following the text below. It is not case sensitive. Containers may be configured to store multiple types of items by writing all the related text items into the custom data field.
 
