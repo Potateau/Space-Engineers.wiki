@@ -9,7 +9,7 @@ The cargo sorter script functions within the grid that the programmable block is
 
 Assembler and Refinery output inventories are automatically emptied into cargo containers if there are appropriate cargo containers available.
 
-Many basic sorting functions are done by the base game.  This includes getting ore to refineries, the needed ingots to assemblers, and bottles that need filling to O2/H2 generators or tanks.
+Many basic sorting functions are done by the base game.  This includes getting ore to refineries, the needed ingots to assemblers, and bottles that need filling to O2/H2 generators.
 
 ## Custom Data Configuration
 For any container to interact with the script the custom data field must be set properly following the text below. It is not case sensitive. Containers may be configured to store multiple types of items by writing all the related text items into the custom data field.
