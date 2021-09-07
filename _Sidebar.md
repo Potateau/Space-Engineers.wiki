@@ -10,5 +10,8 @@
 [Cargo Display and Assembly](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Display-and-Assembly)  
 [Cargo Sorter](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)  
 
+### Block Naming
+[Add Grid Name to Block Name](https://github.com/Potateau/Space-Engineers/wiki/Add-Grid-Name-to-Block-Name)
+
 ## Reference Pages
 [SubtypeId Reference](https://github.com/Potateau/Space-Engineers/wiki/SubtypeID-Reference)
