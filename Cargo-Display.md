@@ -12,7 +12,7 @@ The cargo display script functions within the grid that the programmable block i
 Includes assembler and refinery inventories.
 
 ## Custom Data Configuration
-To display the inventories of items the first line in the Custom Data field must be "cargodisplay"
+To display the inventories of items the first line in the Custom Data field must be "cargodisplay".
 
 Note:
 - Refer to .sbc files in SpaceEngineers\Content\Data for the subtypeId of items.
@@ -21,7 +21,7 @@ Note:
 - Hydrogen and Oxygen displays are custom.  See in the example below for hydrogen; oxygen uses the same format.  No display name functionality.
 - The "/" is necessary where shown.
 
-Enter the items you want to see the inventory of on each line as "subtypeId/displayname".  Use "line break" to get a line break in the display. Formatting must follow the example below.
+Enter the items you want to see the inventory of on each line as "subtypeId/displayname".  The subtypeId field is case sensitive.  Use "line break" to get a line break in the display. Formatting must follow the example below.
 
 **Example Custom Data Text:**  
 cargodisplay  
