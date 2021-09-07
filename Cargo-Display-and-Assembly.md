@@ -34,7 +34,7 @@ Note:
 - The "=" is necessary for the automatic stock portion of the script to function, otherwise the script functions as an inventory display only.
 
 <p align="justify">
-Enter the items you want to see the inventory of and use the auto assembly functionality on each line as "subtypeId/displayname=number" where the number is the target minimum items to keep in stock.  Stock minimum numbers will be formatted for display so large numbers will display with the symbols k for thousand and m for million.
+Enter the items you want to see the inventory of and use the auto assembly functionality on each line as "subtypeId/displayname=number" where the number is the target minimum items to keep in stock.  The subtypeId is case sensitive.  Stock minimum numbers will be formatted for display so large numbers will display with the symbols k for thousand and m for million.
 </p>
 
 Example Custom Data Text:  
