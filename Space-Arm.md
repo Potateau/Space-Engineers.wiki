@@ -1,0 +1,1 @@
+A script that lets you remote control a set of pistons set in the three axis.  Crude and expects the user to set up the pistons properly and have only one space arm visible by the programmable block.
