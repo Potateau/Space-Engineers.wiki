@@ -16,27 +16,14 @@ This script highly recommends the grid having only one assembler that is not set
 To display the inventories of items and control stock of those items the first line in the Custom Data field must be "cargodisplayandassembly"
 
 Note:
-- Refer to .sbc files in SpaceEngineers\Content\Data for the subtypeId of items.
-- Ores and Ingots cause an issue since they share the same name. Include Ore or Ingot as a suffix in the filename to distinguish.
+- Refer to .sbc files in SpaceEngineers\Content\Data for the subtypeId of items or the quick reference linked above for common component subtypeId's.
+- Ores and Ingots cause an issue since they share the same name. Include "ore" or "ingot" as a suffix in the filename to distinguish.
 - Stone and Ice are ores.
 - Hydrogen and Oxygen displays are custom. See in the example below for hydrogen; oxygen uses the same format. No display name functionality.
 - The "/" is necessary where shown.
-- The "=" is necessary for the automatic stock portion of the script to function, otherwise the script functions as an inventory display.
+- The "=" is necessary for the automatic stock portion of the script to function, otherwise the script functions as an inventory display only.
 
-
-
-Enter the items you want to see the inventory of on each line as "subtypeId/displayname".  Use "line break" to get a line break in the display.  Formatting must follow the example below.
-
-Example Custom Data Text:  
-cargodisplayandassembly  
-Steel Plate/Steel Plates  
-Large Tube/Large Steel Tubes  
-line break  
-hydrogen storage/  
-hydrogen capacity/  
-hydrogen tank count/  
-
-To use the auto assembly functionality the line must be entered as "subtypeId/displayname=number" where the number is the target minimum items to keep in stock.  Display functionality of items is the same as above and a panel can be used to both only display the stock of one item and request a restock of others.
+Enter the items you want to see the inventory of and use the auto assembly functionality on each line as "subtypeId/displayname=number" where the number is the target minimum items to keep in stock.  Stock minimum numbers will be formatted for display so large numbers will display with the symbols k for thousand and m for million.
 
 Example Custom Data Text:  
 cargodisplayandassembly  
@@ -45,7 +32,18 @@ Large Tube/Large Steel Tubes=1000
 line break  
 hydrogen storage/  
 hydrogen capacity/  
-hydrogen tank count/  
+hydrogen tank count/ 
+
+If only the display functionality is required, enter the items you want to see the inventory of on each line as "subtypeId/displayname".  Use "line break" to get a line break in the display.  Formatting must follow the example below.
+
+Example Custom Data Text:  
+cargodisplayandassembly  
+Steel Plate/Steel Plates  
+Large Tube/Large Steel Tubes  
+line break  
+hydrogen storage/  
+hydrogen capacity/  
+hydrogen tank count/   
 
 ## Quick Reference Supported Items for Assembly
 Getting the item subtypeId to a blueprint is done through hardcoded if statements in the script.  Not all items are automatically supported so I have to go through them and manual add them.  Updates could potentially break this.  This also means components from mods are not supported.  The table below provides all the current working assembly requests.  I am slowly adding the rest of the vanilla items.
