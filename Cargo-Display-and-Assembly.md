@@ -49,7 +49,7 @@ hydrogen tank count/
 Getting the item subtypeId to a blueprint is done through hardcoded if statements in the script.  Not all items are automatically supported so I have to go through them and manual add them.  Updates could potentially break this.  This also means components from mods are not supported.  The table below provides all the current working assembly requests.  I am slowly adding the rest of the vanilla items.
 
 |Display Name|SubtypeId|Blueprint SubtypeId|Assembly Supported|
-|:---:|:---:|:---:||:---:|
+|:---:|:---:|:---:|:---:|
 |200mm Missile Container|Missile200mm|Missile200mm|Yes|
 |25x184mm NATO Ammo Container|NATO_25x184mm|NATO_25x184mmMagazine|Yes|
 |5.56x45mm NATO Magazine|NATO_5p56x45mm|NATO_5p56x45mmMagazine|Yes|
