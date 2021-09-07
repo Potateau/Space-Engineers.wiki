@@ -12,6 +12,7 @@ To Do:
 - Begin coding Add Grid Name to Block Name
 - Update directory for Add Grid Name to Block Name
 - Update directory for Space Arm
+- Update Space Arm functionality to allow more than one space arm on a grid and auto recognizes orientation of pistons to translate to movement inputs
 
 ## Scripts
 
