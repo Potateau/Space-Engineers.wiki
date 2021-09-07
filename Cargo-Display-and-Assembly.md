@@ -1,19 +1,29 @@
+<p align="justify">
 To display grid cargo and maintain stock.  Builds on the Cargo Display script to also include maintaining stock levels of items if requested on the display panel.
+</p>
 
 [Script Link](https://github.com/Potateau/Space-Engineers/blob/main/CargoDisplayAndAssembly/script.cs)  
 [Directory](https://github.com/Potateau/Space-Engineers/wiki/Directory#cargodisplayandassembledirectory)  
 [SubtypeId Reference](https://github.com/Potateau/Space-Engineers/wiki/SubtypeId-Reference)
 
 ***
+<p align="justify">
 The cargo display and assembly script functions within the grid that the programmable block is part of.  This functionality was chosen so inventories did not change if a ship docked to the grid running the script.  It also allows smaller ships to run this script while docked.  Further, many items could be falsely queued into assemblers if it effected connected grids.
+</p>
 
+<p align="justify">
 The script is not meant to connect to massive assembler stations and instantly refill large amounts of missing items.  It works perfectly fine on grids with a large amount of assemblers.  Instead it has been designed to be more of a passive system only queueing 10 items about every 2 seconds(100 ticks).  This keeps your assemblers free of large production queues so you can still manually queue a blueprint or large order of items that you may not otherwise have been keeping stock of with the script.
+</p>
 
 ## Potential User Issues
+<p align="justify">
 This script highly recommends the grid having only one assembler that is not set to cooperative mode.  If you have multiple assemblers not set to cooperative mode it will queue missing items in all of them.  The queue has been set to 10 at a time so you will not overshoot the production goal by a large amount if this is the case, however, many assemblers not set to cooperative mode and combined with even one assembler set to cooperative mode can make you over produce by a large amount if you are short on resources.
+</p>
 
 ## Custom Data Configuration
+<p align="justify">
 To display the inventories of items and control stock of those items the first line in the Custom Data field must be "cargodisplayandassembly"
+</p>
 
 Note:
 - Refer to .sbc files in SpaceEngineers\Content\Data for the subtypeId of items or the quick reference linked above for common component subtypeId's.
@@ -23,7 +33,9 @@ Note:
 - The "/" is necessary where shown.
 - The "=" is necessary for the automatic stock portion of the script to function, otherwise the script functions as an inventory display only.
 
+<p align="justify">
 Enter the items you want to see the inventory of and use the auto assembly functionality on each line as "subtypeId/displayname=number" where the number is the target minimum items to keep in stock.  Stock minimum numbers will be formatted for display so large numbers will display with the symbols k for thousand and m for million.
+</p>
 
 Example Custom Data Text:  
 cargodisplayandassembly  
@@ -34,7 +46,9 @@ hydrogen storage/
 hydrogen capacity/  
 hydrogen tank count/ 
 
+<p align="justify">
 If only the display functionality is required, enter the items you want to see the inventory of on each line as "subtypeId/displayname".  Use "line break" to get a line break in the display.  Formatting must follow the example below.
+</p>
 
 Example Custom Data Text:  
 cargodisplayandassembly  
@@ -46,7 +60,9 @@ hydrogen capacity/
 hydrogen tank count/   
 
 ## Quick Reference Supported Items for Assembly
+<p align="justify">
 Getting the item subtypeId to a blueprint is done through hardcoded if statements in the script.  Not all items are automatically supported so I have to go through them and manual add them.  Updates could potentially break this.  This also means components from mods are not supported.  The table below provides all the current working assembly requests.
+</p>
 
 |Display Name|SubtypeId|Blueprint SubtypeId|Assembly Supported|
 |:---:|:---:|:---:|:---:|
