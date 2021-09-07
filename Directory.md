@@ -31,5 +31,5 @@ To sort grid cargo.
 ## "spacearm"
 Remote control of a space arm.
 
-[Main Page - Space Arm](https://github.com/Potateau/Space-Engineers/wiki/Space-Arm)
-[Script Link](https://github.com/Potateau/Space-Engineers/blob/main/Space%20Arm/script.cs)
+[Main Page - Space Arm](https://github.com/Potateau/Space-Engineers/wiki/Space-Arm)  
+[Script Link](https://github.com/Potateau/Space-Engineers/blob/main/Space%20Arm/script.cs)  
