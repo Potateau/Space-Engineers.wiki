@@ -14,7 +14,7 @@
 [Add Grid Name to Block Name](https://github.com/Potateau/Space-Engineers/wiki/Add-Grid-Name-to-Block-Name)
 
 ### Remote Control
-Space Arm
+[Space Arm](https://github.com/Potateau/Space-Engineers/wiki/Space-Arm)
 
 ## Reference Pages
 [SubtypeId Reference](https://github.com/Potateau/Space-Engineers/wiki/SubtypeID-Reference)
