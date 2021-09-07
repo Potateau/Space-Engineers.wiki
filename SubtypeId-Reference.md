@@ -1,5 +1,3 @@
-[Space Engineers Wiki](https://www.spaceengineerswiki.com/index.php?title=Property:SubtypeId&until=Vanilla%2FComponent%2FThrust#SMWResults)
-
 |Display Name|Component SubtypeId|Blueprint SubtypeId
 |:---:|:---:|:---:|
 |200mm Missile Container|Missile200mm|Missile200mm|
@@ -29,3 +27,5 @@
 |Superconductor Component|Superconductor|Superconductor|
 |Thruster Components|Thrust|ThrustComponent|
 |Zone Chip|ZoneChip|ZoneChip|
+
+[Space Engineers Wiki](https://www.spaceengineerswiki.com/index.php?title=Property:SubtypeId&until=Vanilla%2FComponent%2FThrust#SMWResults)
