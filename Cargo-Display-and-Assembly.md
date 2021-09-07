@@ -48,9 +48,34 @@ hydrogen tank count/
 ## Quick Reference Supported Items for Assembly
 Getting the item subtypeId to a blueprint is done through hardcoded if statements in the script.  Not all items are automatically supported so I have to go through them and manual add them.  Updates could potentially break this.  This also means components from mods are not supported.  The table below provides all the current working assembly requests.  I am slowly adding the rest of the vanilla items.
 
-|Display Name|SubtypeId|Assembly Supported|
-|:---:|:---:|:---:|
-|Steel Plates|SteelPlates|Yes|
-|Large Steel Tubes|LargeTube|Yes|  
+|Display Name|SubtypeId|Blueprint SubtypeId|Assembly Supported|
+|:---:|:---:|:---:||:---:|
+|200mm Missile Container|Missile200mm|Missile200mm|Yes|
+|25x184mm NATO Ammo Container|NATO_25x184mm|NATO_25x184mmMagazine|Yes|
+|5.56x45mm NATO Magazine|NATO_5p56x45mm|NATO_5p56x45mmMagazine|Yes|
+|Bulletproof Glass|BulletproofGlass|BulletproofGlass|Yes|
+|Canvas|Canvas|Canvas|Yes|
+|Computer|Computer|ComputerComponent|Yes|
+|Construction Component|Construction|ConstructionComponent|Yes|
+|Detector Components|Detector|DetectorComponent|Yes|
+|Display|Display|Display|Yes|
+|Explosives|Explosives|ExplosivesComponent|Yes|
+|Girder|Girder|GirderComponent|Yes|
+|Gravity Generator Components|GravityGenerator|GravityGeneratorComponent|Yes|
+|Interior Plate|InteriorPlate|InteriorPlate|Yes|
+|Large Steel Tubes|LargeTube|LargeTube|Yes|
+|Medical Components|Medical|MedicalComponent|Yes|
+|Metal Grid|MetalGrid|MetalGrid|Yes|
+|Motor|Motor|MotorComponent|Yes|
+|MR-20 Magazine|AutomaticRifleGun_Mag_20rd|AutomaticRifleGun_Mag_20rd|Yes|
+|Power Cell|PowerCell|PowerCell|Yes|
+|Radio-Communication Components|RadioCommunication|RadioCommunicationComponent|Yes|
+|Reactor Components|Reactor|ReactorComponent|Yes|
+|Small Steel Tube|SmallTube|SmallTube|Yes|
+|Solar Cell|SolarCell|SolarCell|Yes|
+|Steel Plates|SteelPlate|SteelPlate|Yes|
+|Superconductor Component|Superconductor|Superconductor|Yes|
+|Thruster Components|Thrust|ThrustComponent|Yes|
+|Zone Chip|ZoneChip|ZoneChip|Yes|
 
 - all items are supported for display if you know the correct subtypeId
