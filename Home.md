@@ -11,7 +11,6 @@ To Do:
   - Cargo Sorter
 - Begin coding Add Grid Name to Block Name
 - Update directory for Add Grid Name to Block Name
-- Begin coding Space Arm
 - Update directory for Space Arm
 
 ## Scripts
@@ -27,7 +26,7 @@ To Do:
 [Add Grid Name to Block Name](https://github.com/Potateau/Space-Engineers/wiki/Add-Grid-Name-to-Block-Name)
 
 ### Remote Control
-Space Arm
+[Space Arm](https://github.com/Potateau/Space-Engineers/wiki/Space-Arm)
 
 ## Reference Pages
 [SubtypeId Reference](https://github.com/Potateau/Space-Engineers/wiki/SubtypeID-Reference)
