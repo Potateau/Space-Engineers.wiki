@@ -46,7 +46,7 @@ hydrogen capacity/
 hydrogen tank count/   
 
 ## Quick Reference Supported Items for Assembly
-Getting the item subtypeId to a blueprint is done through hardcoded if statements in the script.  Not all items are automatically supported so I have to go through them and manual add them.  Updates could potentially break this.  This also means components from mods are not supported.  The table below provides all the current working assembly requests.  I am slowly adding the rest of the vanilla items.
+Getting the item subtypeId to a blueprint is done through hardcoded if statements in the script.  Not all items are automatically supported so I have to go through them and manual add them.  Updates could potentially break this.  This also means components from mods are not supported.  The table below provides all the current working assembly requests.
 
 |Display Name|SubtypeId|Blueprint SubtypeId|Assembly Supported|
 |:---:|:---:|:---:|:---:|
