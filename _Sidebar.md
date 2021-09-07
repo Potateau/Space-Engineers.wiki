@@ -1,8 +1,9 @@
 # [Home](https://github.com/Potateau/Space-Engineers/wiki)  
 
-[In-Game Directory](https://github.com/Potateau/Space-Engineers/wiki/Directory)
 
 ## Scripts
+
+[In-Game Directory](https://github.com/Potateau/Space-Engineers/wiki/Directory)
 
 ### Grid Cargo Display, Assembly, and Sorting
 [Cargo Display](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Display)  
