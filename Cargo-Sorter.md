@@ -34,3 +34,5 @@ Miscellaneous => misc
 
 ## Development
 Currently working on balancing input inventories of refineries.  For now sharing mode is adequate for assemblers and they will only pull the resources they need into their input inventories.
+
+Reduce use of global variables and instead properly use sending the variable to the function
