@@ -1,7 +1,8 @@
 To display grid cargo and maintain stock.  Builds on the Cargo Display script to also include maintaining stock levels of items if requested on the display panel.
 
 [Script Link](https://github.com/Potateau/Space-Engineers/blob/main/CargoDisplayAndAssembly/script.cs)  
-[Directory](https://github.com/Potateau/Space-Engineers/wiki/Directory#cargodisplayandassembledirectory)
+[Directory](https://github.com/Potateau/Space-Engineers/wiki/Directory#cargodisplayandassembledirectory)  
+[SubtypeId Reference](https://github.com/Potateau/Space-Engineers/wiki/SubtypeId-Reference)
 
 ***
 The cargo display and assembly script functions within the grid that the programmable block is part of.  This functionality was chosen so inventories did not change if a ship docked to the grid running the script.  It also allows smaller ships to run this script while docked.  Further, many items could be falsely queued into assemblers if it effected connected grids.
