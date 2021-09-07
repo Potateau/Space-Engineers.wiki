@@ -5,7 +5,9 @@ Script for displaying grid cargo onto text panels.
 [SubtypeId Reference](https://github.com/Potateau/Space-Engineers/wiki/SubtypeId-Reference)
 
 ***
+<p align="justify">
 The cargo display script functions within the grid that the programmable block is part of.  This functionality was chosen so inventories did not change if a ship docked to the grid running the script.  It also allows smaller ships to run this script while docked.
+</p>
 
 Includes assembler and refinery inventories.
 
