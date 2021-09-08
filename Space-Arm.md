@@ -58,4 +58,4 @@ Example:
 > pitch  
 > -1  
 
-![Pitch, Yaw, and Roll example](https://en.wikipedia.org/wiki/Aircraft_principal_axes#/media/File:Yaw_Axis_Corrected.svg)
+![Pitch, Yaw, and Roll example](https://png.pngitem.com/pimgs/s/27-271016_kinect-joint-rotation-pitch-yaw-roll-unity-hd.png)
