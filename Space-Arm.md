@@ -1,7 +1,7 @@
 A script that lets you remote control a set of pistons, rotors, and hinges through normal ship movement inputs.  
 
 [Script Link](https://github.com/Potateau/Space-Engineers/blob/main/Space%20Arm/script.cs)  
-[Directory](https://github.com/Potateau/Space-Engineers/wiki/Directory#spacearm)  
+[In-Game Directory](https://github.com/Potateau/Space-Engineers/wiki/Directory#spacearm)  
 
 ***
 <p align="justify">
