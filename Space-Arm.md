@@ -15,7 +15,7 @@ By default the script does not turn off cockpit control of gyroscopes.
 
 Script has a static input sensitivity.  Pistons, rotors, and hinges may move too fast or too slow for your liking. 
 
-The script will automatically rename any piston, rotor, hinge, or cockpit that it interacts with to contain the contents of the cockpit's custom data field 
+The script will automatically rename any piston, rotor, hinge, or cockpit that it interacts with to contain the contents of the cockpit's custom data field.  
 </p>
 
 ## Custom Data Configuration
@@ -58,4 +58,9 @@ Example:
 > pitch  
 > -1  
 
-![Pitch, Yaw, and Roll example](https://png.pngitem.com/pimgs/s/27-271016_kinect-joint-rotation-pitch-yaw-roll-unity-hd.png)
+<p align="center">
+  <img src="https://github.com/Potateau/Space-Engineers/blob/main/Images/axisreference.jpg">  
+</p>
+<p align="center">
+Axis Naming Convention Image
+</p>
