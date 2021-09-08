@@ -28,8 +28,7 @@ To sort grid cargo.
 [Main Page - Cargo Sorter](https://github.com/Potateau/Space-Engineers/wiki/Cargo-Sorter)  
 [Script Link](https://github.com/Potateau/Space-Engineers/blob/main/CargoSorter/script.cs)
 
-## "spacearm"
-Not coded  
+## "spacearmdirectory"
 Remote control of a space arm.
 
 [Main Page - Space Arm](https://github.com/Potateau/Space-Engineers/wiki/Space-Arm)  
