@@ -11,8 +11,6 @@ The space arm script can be used for making a remote control set of pistons, rot
 ## Potential User Issues
 
 <p align="justify">
-By default the script does not turn off cockpit control of gyroscopes.
-
 Script has a static input sensitivity.  Pistons, rotors, and hinges may move too fast or too slow for your liking. 
 
 The script will automatically rename any piston, rotor, hinge, or cockpit that it interacts with to contain the contents of the cockpit's custom data field.  
