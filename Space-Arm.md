@@ -62,3 +62,6 @@ Example:
 <p align="center">
 Axis Naming Convention Image
 </p>
+
+### Sensitivity
+Enter the sensitivity factor into the run argument of the programmable block.  It takes any number.  The pistons and rotors use the same sensitivity factor.
