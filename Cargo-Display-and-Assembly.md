@@ -93,6 +93,6 @@ Getting the item subtypeId to a blueprint is done through hardcoded if statement
 |Superconductor Component|Superconductor|Superconductor|Yes|
 |Thruster Components|Thrust|ThrustComponent|Yes|
 |Zone Chip|ZoneChip|ZoneChip|Yes|
-|MR-50A Magazine|RapidFireAutomaticRifleGun_Mag_50rd|No|
+|MR-50A Magazine|RapidFireAutomaticRifleGun_Mag_50rd|RapidFireAutomaticRifleGun_Mag_50rd|Yes|
 
 - all items are supported for display if you know the correct subtypeId
