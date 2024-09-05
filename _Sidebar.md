@@ -17,5 +17,5 @@
 [Space Arm](https://github.com/Potateau/Space-Engineers/wiki/Space-Arm)
 
 ## Reference Pages
-[Malware's wiki](https://github.com/malware-dev/MDK-SE/wiki)  
+[Malware's wiki](https://github.com/malforge/mdk2/wiki)  
 [SubtypeId Reference](https://github.com/Potateau/Space-Engineers/wiki/SubtypeID-Reference)
