@@ -28,5 +28,6 @@
 |Thruster Components|Thrust|ThrustComponent|
 |Zone Chip|ZoneChip|ZoneChip|
 |MR-50A Magazine|RapidFireAutomaticRifleGun_Mag_50rd|RapidFireAutomaticRifleGun_Mag_50rd|
+|Gravel|Stone||
 
 [Space Engineers Wiki](https://www.spaceengineerswiki.com/index.php?title=Property:SubtypeId&until=Vanilla%2FComponent%2FThrust#SMWResults)
