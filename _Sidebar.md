@@ -16,6 +16,9 @@
 ### Remote Control
 [Space Arm](https://github.com/Potateau/Space-Engineers/wiki/Space-Arm)
 
+### Ship Stabilizer
+[Ship Stabilizer](https://github.com/Potateau/Space-Engineers/wiki/Ship-Stabilizer)
+
 ## Reference Pages
 [Malware's wiki](https://github.com/malforge/mdk2/wiki)  
 [Malware's API Reference, old wiki](https://github.com/malware-dev/MDK-SE/wiki/Api-Index)  
