@@ -19,6 +19,9 @@ Currently the scripts are for simple cargo display, sorting, and stock managemen
 ### Remote Control
 [Space Arm](https://github.com/Potateau/Space-Engineers/wiki/Space-Arm)
 
+### Ship Stabilizer
+[Script](https://github.com/Potateau/Space-Engineers/blob/main/Stabilizer/script.cs)
+
 ## Reference Pages
 [Malware's wiki](https://github.com/malware-dev/MDK-SE/wiki)  
 [SubtypeId Reference](https://github.com/Potateau/Space-Engineers/wiki/SubtypeID-Reference)
