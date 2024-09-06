@@ -12,12 +12,12 @@ The cargo display and assembly script functions within the grid that the program
 </p>
 
 <p align="justify">
-The script is not meant to connect to massive assembler stations and instantly refill large amounts of missing items.  It works perfectly fine on grids with a large amount of assemblers.  Instead it has been designed to be more of a passive system only queueing 10 items about every 2 seconds(100 ticks).  This keeps your assemblers free of large production queues so you can still manually queue a blueprint or large order of items that you may not otherwise have been keeping stock of with the script.
+The script is not meant to connect to massive assembler stations and instantly refill large amounts of missing items.  It works perfectly fine on grids with a large amount of assemblers.  Instead it has been designed to be more of a passive system only queueing a default of 10 items about every 2 seconds(100 ticks).  This keeps your assemblers free of large production queues so you can still manually queue a blueprint or large order of items that you may not otherwise have been keeping stock of with the script. The script supports a custom value by typing a number into the run argument of the programmable block. Do be aware that the larger the number the higher the production will overshoot the targeted value.
 </p>
 
 ## Potential User Issues
 <p align="justify">
-This script highly recommends the grid having only one assembler that is not set to cooperative mode.  If you have multiple assemblers not set to cooperative mode it will queue missing items in all of them.  The queue has been set to 10 at a time so you will not overshoot the production goal by a large amount if this is the case, however, many assemblers not set to cooperative mode and combined with even one assembler set to cooperative mode can make you over produce by a large amount if you are short on resources.
+This script highly recommends the grid having only one assembler that is not set to cooperative mode.  If you have multiple assemblers not set to cooperative mode it will queue missing items in all of them.  The queue has been set to a default of 10 at a time so you will not overshoot the production goal by a large amount if this is the case, however, many assemblers not set to cooperative mode and combined with even one assembler set to cooperative mode can make you over produce by a large amount if you are short on resources.
 </p>
 
 ## Custom Data Configuration
