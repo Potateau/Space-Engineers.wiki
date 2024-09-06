@@ -18,4 +18,5 @@
 
 ## Reference Pages
 [Malware's wiki](https://github.com/malforge/mdk2/wiki)  
+[Malware's API Reference, old wiki](https://github.com/malware-dev/MDK-SE/wiki/Api-Index)
 [SubtypeId Reference](https://github.com/Potateau/Space-Engineers/wiki/SubtypeID-Reference)
