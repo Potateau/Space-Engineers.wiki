@@ -20,7 +20,7 @@ Currently the scripts are for simple cargo display, sorting, and stock managemen
 [Space Arm](https://github.com/Potateau/Space-Engineers/wiki/Space-Arm)
 
 ### Ship Stabilizer
-[Script](https://github.com/Potateau/Space-Engineers/blob/main/Stabilizer/script.cs)
+[Ship Stabilizer](https://github.com/Potateau/Space-Engineers/wiki/Ship-Stabilizer)
 
 ## Reference Pages
 [Malware's wiki](https://github.com/malware-dev/MDK-SE/wiki)  
