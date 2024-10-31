@@ -17,7 +17,9 @@ The script is not meant to connect to massive assembler stations and instantly r
 
 ## Potential User Issues
 <p align="justify">
-This script highly recommends the grid having only one assembler that is not set to cooperative mode.  If you have multiple assemblers not set to cooperative mode it will queue missing items in all of them.  The queue has been set to a default of 10 at a time so you will not overshoot the production goal by a large amount if this is the case, however, many assemblers not set to cooperative mode and combined with even one assembler set to cooperative mode can make you over produce by a large amount if you are short on resources.
+This script highly recommends the grid having only one assembler that is not set to cooperative mode. The enables the script to send the production target to the one assembler and then the rest take the queue from it allowing for faster production. The queue has been set to a default of 50 at a time so you will not overshoot the production goal by a large amount. No big push or reason to add a feature to try to hit the production target exactly.
+
+If at any time any of the assemblers on the grid have a queue then this script will not add anything to the production queue. This means queuing something and not having the ingots for it will halt all production.
 </p>
 
 ## Custom Data Configuration
