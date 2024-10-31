@@ -3,6 +3,7 @@
 |200mm Missile Container|Missile200mm|Missile200mm|
 |25x184mm NATO Ammo Container|NATO_25x184mm|NATO_25x184mmMagazine|
 |5.56x45mm NATO Magazine|NATO_5p56x45mm|NATO_5p56x45mmMagazine|
+|Autocannon Magazine|AutocannonClip|Position0090_AutocannonClip|
 |Bulletproof Glass|BulletproofGlass|BulletproofGlass|
 |Canvas|Canvas|Canvas|
 |Computer|Computer|ComputerComponent|
@@ -15,7 +16,7 @@
 |Interior Plate|InteriorPlate|InteriorPlate|
 |Large Steel Tubes|LargeTube|LargeTube|
 |Medical Components|Medical|MedicalComponent|
-|Metal Grid|MetalGrid|MetalGrid
+|Metal Grid|MetalGrid|MetalGrid|
 |Motor|Motor|MotorComponent|
 |MR-20 Magazine|AutomaticRifleGun_Mag_20rd|AutomaticRifleGun_Mag_20rd|
 |Power Cell|PowerCell|PowerCell|
