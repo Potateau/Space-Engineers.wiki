@@ -19,7 +19,9 @@ Many basic sorting functions are done by the base game.  This includes getting o
 
 ## Potential User Issues
 <p align="justify">
-The sorting time is restricted to once every 100 ticks but this can still make manually moving bottles from one container to another frustrating as if you try to move the item by click and drag it will just not work unless you do it between inventory checks.  Other items do not have this issue.
+A cycle of five seconds has been added where the script reads real time and tries to move bottles for five seconds and then leaves bottles alone for five seconds. This gives the grid a chance to automatically move the bottles into O2/H2 Generators, Oxygen Tanks, or Hydrogen Tanks to fill them.
+
+I have noticed when interacting with other mods or modded blocks that move items into said blocks the script can run into an error where it tries to move an item after a mod has already moved it. This makes the script stop and needs to be manually restarted.
 </p>
 
 ## Custom Data Configuration
