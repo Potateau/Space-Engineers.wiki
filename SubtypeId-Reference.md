@@ -3,6 +3,7 @@
 |Rocket|Missile200mm|Position0100_Missile200mm|
 |25x184mm NATO Ammo Container|NATO_25x184mm|NATO_25x184mmMagazine|
 |5.56x45mm NATO Magazine|NATO_5p56x45mm|NATO_5p56x45mmMagazine|
+|Assault Cannon Shell|MediumCalibreAmmo|Position0110_MediumCalibreAmmo|
 |Autocannon Magazine|AutocannonClip|Position0090_AutocannonClip|
 |Bulletproof Glass|BulletproofGlass|BulletproofGlass|
 |Canvas|Canvas|Canvas|
